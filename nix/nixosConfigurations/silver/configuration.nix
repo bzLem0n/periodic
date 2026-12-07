@@ -25,5 +25,12 @@
 
   nixpkgs.config.rocmSupport = true;
 
+  qt.hifps = {
+    enable = true;
+    intervalMs = 6; # 6 (144Hz), 4 (240Hz), or 1 (universal)
+    # binaryCache.enable = true; # enabled by default (adds qt6-hifps-nix.cachix.org)
+    threadedRenderLoop = true; # optional: sets QSG_RENDER_LOOP=threaded
+  };
+
   system.stateVersion = "25.05";
 }
