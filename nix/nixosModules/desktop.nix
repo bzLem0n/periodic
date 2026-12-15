@@ -9,6 +9,7 @@
   imports = [
     inputs.self.nixosModules.sound
     inputs.self.nixosModules.kmscon
+    inputs.self.nixosModules.firefox
   ];
 
   environment.plasma6.excludePackages = with pkgs; [
@@ -16,10 +17,6 @@
     pkgs.kdePackages.elisa
     pkgs.kdePackages.gwenview
   ];
-
-  environment.sessionVariables = {
-    MOZ_USE_XINPUT2 = "1";
-  };
 
   environment.systemPackages = with pkgs; [
     #    calibre
@@ -103,14 +100,6 @@
     droidcam.enable = true;
     kdeconnect.enable = true;
     virt-manager.enable = true;
-
-    firefox = {
-      enable = true;
-      languagePacks = [ "en-CA" ];
-      preferences = {
-        "widget.use-xdg-desktop-portal.file-picker" = 1;
-      };
-    };
   };
 
   services = {
