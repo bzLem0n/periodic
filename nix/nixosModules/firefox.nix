@@ -18,5 +18,18 @@
       "browser.newtabpage.activity-stream.nova.enabled" = false;
       "widget.use-xdg-desktop-portal.file-picker" = 1;
     };
+
+    policies = {
+      AppAutoUpdate                 = false;
+      BackgroundAppUpdate           = false;
+      DisableFirefoxStudies         = true;
+      DisableFirefoxScreenshots     = true;
+      DisableForgetButton           = true;
+      DisableMasterPasswordCreation = true;
+      DisablePocket                 = true;
+      DisableTelemetry              = true;
+      DisableFormHistory            = true;
+      OfferToSaveLogins             = false;
+    };
   };
 }
