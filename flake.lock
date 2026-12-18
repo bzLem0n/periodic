@@ -258,27 +258,6 @@
         "type": "github"
       }
     },
-    "qt6-hifps-nix": {
-      "inputs": {
-        "nixpkgs-stable": [],
-        "nixpkgs-unstable": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797562722,
-        "narHash": "sha256-cXq22afnx7y+7UPMsAAmJiBDzqAn7REOIM0MeRRHu/A=",
-        "owner": "ekisu",
-        "repo": "qt6-hifps-nix",
-        "rev": "58c1dd74d4534cc173ebd2942d637e62f6115846",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ekisu",
-        "repo": "qt6-hifps-nix",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "disko": "disko",
@@ -286,7 +265,6 @@
         "home-manager": "home-manager",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
-        "qt6-hifps-nix": "qt6-hifps-nix",
         "stylix": "stylix",
         "systems": "systems"
       }
