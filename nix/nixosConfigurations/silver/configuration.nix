@@ -6,6 +6,8 @@
   ...
 }:
 {
+  boot.kernelPackages = pkgs.linuxPackages_7_3;
+
   networking = {
     hostName = "silver";
     hostId = "c4183603";
