@@ -13,8 +13,6 @@
     inputs.home-manager.nixosModules.home-manager
     inputs.disko.nixosModules.disko
 
-    inputs.qt6-hifps-nix.nixosModules.default
-
     ./configuration.nix
     ./hardware-configuration.nix
     ./disk-config.nix
