@@ -7,6 +7,7 @@
 {
   home.packages = with pkgs; [
     cachix
+    dix
     nh
     nix-output-monitor
   ];

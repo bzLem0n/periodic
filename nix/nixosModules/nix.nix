@@ -9,6 +9,7 @@
 
   environment.systemPackages = with pkgs; [
     cachix
+    dix
     nix-output-monitor
   ];
 
